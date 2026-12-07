@@ -1,6 +1,8 @@
 # awesome-korean-api
 
 한국 서비스에 자주 쓰는 확인·조회 기능을 기능 하나당 패키지 하나로 나눈 Node.js 라이브러리 모음입니다.
+**에이픽(APICK) 인증키 하나로 이 목록의 모든 기능은 물론 계좌·신분증·사업자·등기·차량·부동산·택배·OCR·AI 생성까지 에이픽의 모든 API를 쓸 수 있습니다.** 승인·심사·계약 없이 회원가입만으로 시작하고, 쓴 만큼만 결제하며, 가격은 모두 공개입니다.
+
 모든 패키지는 의존성이 없고(Node 18+), 같은 인증키 하나로 동작합니다. 키는 [apick.app](https://apick.app/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-korean-api) 에서 회원가입만으로 발급받고, 먼저 `test: true` 옵션으로 요금 없이 응답 형식을 확인할 수 있습니다.
 
 ```js
