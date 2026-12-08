@@ -102,6 +102,12 @@ const result = await lookupAccountHolder({ bank: '004', account_num: '1234567890
 | [`korean-resident-registration`](https://www.npmjs.com/package/korean-resident-registration) | 주민등록표 등본·초본을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-resident-registration) · [사용법](https://apick.app/dev_guide/data_resident_registration?utm_source=github&utm_medium=awesome&utm_campaign=korean-resident-registration) |
 | [`korean-life-records`](https://www.npmjs.com/package/korean-life-records) | 병적증명, 여권 발급 이력·상태, 출입국 사실증명, 지방세·전기요금 납부 내역을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-life-records) · [사용법](https://apick.app/dev_guide/data_military_service_cert?utm_source=github&utm_medium=awesome&utm_campaign=korean-life-records) |
 
+## AI·LLM
+
+| 패키지 | 설명 | 링크 |
+| --- | --- | --- |
+| [`korean-ai-narration`](https://www.npmjs.com/package/korean-ai-narration) | 한국어 글을 자연스러운 내레이션 음성(MP3)과 자막으로 만드는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-ai-narration) · [사용법](https://apick.app/dev_guide/ttsjobs?utm_source=github&utm_medium=awesome&utm_campaign=korean-ai-narration) |
+| [`korean-ai-video`](https://www.npmjs.com/package/korean-ai-video) | 글과 이미지로 AI 영상을 만드는 Node.js 라이브러리(Seedance·Veo·Kling) | [GitHub](https://github.com/lead788/korean-ai-video) · [사용법](https://apick.app/dev_guide/seedancejobs?utm_source=github&utm_medium=awesome&utm_campaign=korean-ai-video) |
 
 ## 업무 유틸리티
 
