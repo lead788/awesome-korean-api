@@ -22,6 +22,7 @@ const result = await lookupAccountHolder({ bank: '004', account_num: '1234567890
 | [`korean-employment-cert`](https://www.npmjs.com/package/korean-employment-cert) | 본인 승인 후 고용보험 기반 재직·고용 이력을 조회하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-employment-cert) · [사용법](https://apick.app/dev_guide/data_employment?utm_source=github&utm_medium=awesome&utm_campaign=korean-employment-cert) |
 | [`korean-tax-cert`](https://www.npmjs.com/package/korean-tax-cert) | 본인 승인 후 납세·납부 이력을 조회하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-tax-cert) · [사용법](https://apick.app/dev_guide/data_tax_payment_history?utm_source=github&utm_medium=awesome&utm_campaign=korean-tax-cert) |
 | [`korean-income-cert`](https://www.npmjs.com/package/korean-income-cert) | 본인 승인 후 일용·간이·용역 소득 내역을 조회하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-income-cert) · [사용법](https://apick.app/dev_guide/data_income_by_payer?utm_source=github&utm_medium=awesome&utm_campaign=korean-income-cert) |
+| [`korean-verification-packages`](https://www.npmjs.com/package/korean-verification-packages) | 경력 검증, 운전직 채용, 사업자 대출, 개인회생, 연말정산, 폐업 정리용 묶음 조회를 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-verification-packages) · [사용법](https://apick.app/dev_guide/data_pkg_career_verification?utm_source=github&utm_medium=awesome&utm_campaign=korean-verification-packages) |
 
 ## 사업자·기업·부동산
 
@@ -39,6 +40,12 @@ const result = await lookupAccountHolder({ bank: '004', account_num: '1234567890
 | [`korean-debarred-company`](https://www.npmjs.com/package/korean-debarred-company) | 거래·계약 전에 부정당제재(입찰 참가 제한) 업체인지 확인하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-debarred-company) · [사용법](https://apick.app/dev_guide/debarred_company?utm_source=github&utm_medium=awesome&utm_campaign=korean-debarred-company) |
 | [`korean-corp-disclosure`](https://www.npmjs.com/package/korean-corp-disclosure) | 상장·외감 기업의 기업 스냅샷, 공시 이벤트, 재무 건전성을 분석하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-corp-disclosure) · [사용법](https://apick.app/dev_guide/dart_company?utm_source=github&utm_medium=awesome&utm_campaign=korean-corp-disclosure) |
 | [`korean-bid-notice`](https://www.npmjs.com/package/korean-bid-notice) | 공공 입찰 기회와 낙찰 경쟁 상황을 분석하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-bid-notice) · [사용법](https://apick.app/dev_guide/bid_notice?utm_source=github&utm_medium=awesome&utm_campaign=korean-bid-notice) |
+| [`korean-tax-clearance-cert`](https://www.npmjs.com/package/korean-tax-clearance-cert) | 납세증명서, 납부내역증명, 소득금액증명, 표준재무제표증명, 폐업사실증명을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-tax-clearance-cert) · [사용법](https://apick.app/dev_guide/data_tax_clearance_cert?utm_source=github&utm_medium=awesome&utm_campaign=korean-tax-clearance-cert) |
+| [`korean-cash-receipt`](https://www.npmjs.com/package/korean-cash-receipt) | 현금영수증 발급내역, 소득공제 내역, 정정·취소 내역을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-cash-receipt) · [사용법](https://apick.app/dev_guide/data_cash_receipt_deduction?utm_source=github&utm_medium=awesome&utm_campaign=korean-cash-receipt) |
+| [`korean-etax-invoice`](https://www.npmjs.com/package/korean-etax-invoice) | 전자세금계산서 매입·매출 내역과 합계표, 거래처·품목, 전송 상태를 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-etax-invoice) · [사용법](https://apick.app/dev_guide/data_etax_sales_list?utm_source=github&utm_medium=awesome&utm_campaign=korean-etax-invoice) |
+| [`korean-business-sales-purchase`](https://www.npmjs.com/package/korean-business-sales-purchase) | 사업자의 매출·매입 내역과 누계, 가맹점·소비자 사용 내역, 증빙서류 묶음을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-business-sales-purchase) · [사용법](https://apick.app/dev_guide/data_business_sales?utm_source=github&utm_medium=awesome&utm_campaign=korean-business-sales-purchase) |
+| [`korean-biz-search`](https://www.npmjs.com/package/korean-biz-search) | 업종·지역·키워드로 사업자를 찾는 통합 검색 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-biz-search) · [사용법](https://apick.app/dev_guide/biz_search?utm_source=github&utm_medium=awesome&utm_campaign=korean-biz-search) |
+| [`korean-tax-verify`](https://www.npmjs.com/package/korean-tax-verify) | 세금 증명서 원본, 전자세금계산서 발급 사실, 등기·증명서 발급확인번호를 확인하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-tax-verify) · [사용법](https://apick.app/dev_guide/tax_cert_verify?utm_source=github&utm_medium=awesome&utm_campaign=korean-tax-verify) |
 
 ## 차량
 
@@ -50,6 +57,7 @@ const result = await lookupAccountHolder({ bank: '004', account_num: '1234567890
 | [`korean-car-flooding-check`](https://www.npmjs.com/package/korean-car-flooding-check) | 차량의 침수차 여부와 폐차·사고 처리 여부를 확인하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-car-flooding-check) · [사용법](https://apick.app/dev_guide/get_car_flooding?utm_source=github&utm_medium=awesome&utm_campaign=korean-car-flooding-check) |
 | [`korean-vehicle-data`](https://www.npmjs.com/package/korean-vehicle-data) | 차량 목록, 차종별 정보, 배출가스 인증, 부품 품번을 조회하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-vehicle-data) · [사용법](https://apick.app/dev_guide/vehicle_catalog?utm_source=github&utm_medium=awesome&utm_campaign=korean-vehicle-data) |
 | [`korean-hipass-unpaid`](https://www.npmjs.com/package/korean-hipass-unpaid) | 하이패스 통행료 미납 여부를 확인하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-hipass-unpaid) · [사용법](https://apick.app/dev_guide/hipass_unpaid?utm_source=github&utm_medium=awesome&utm_campaign=korean-hipass-unpaid) |
+| [`korean-driver-license-check`](https://www.npmjs.com/package/korean-driver-license-check) | 운전면허 보유 상태, 7년 무사고, 기납 과태료·범칙금, 운전경력증명을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-driver-license-check) · [사용법](https://apick.app/dev_guide/data_driving_license?utm_source=github&utm_medium=awesome&utm_campaign=korean-driver-license-check) |
 
 ## 문서·이미지 판독
 
@@ -61,6 +69,8 @@ const result = await lookupAccountHolder({ bank: '004', account_num: '1234567890
 | [`korean-pdf-tools`](https://www.npmjs.com/package/korean-pdf-tools) | HTML·DOCX를 PDF로, PDF를 DOCX·이미지로 바꾸고 PDF를 합치는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-pdf-tools) · [사용법](https://apick.app/dev_guide/html_to_pdf?utm_source=github&utm_medium=awesome&utm_campaign=korean-pdf-tools) |
 | [`korean-face-compare`](https://www.npmjs.com/package/korean-face-compare) | 이미지 속 얼굴을 인식하고 두 얼굴의 유사도를 비교하며 모자이크 처리하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-face-compare) · [사용법](https://apick.app/dev_guide/face_similarity?utm_source=github&utm_medium=awesome&utm_campaign=korean-face-compare) |
 | [`korean-card-ocr`](https://www.npmjs.com/package/korean-card-ocr) | 결제카드와 사업자 서류 이미지를 판독하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-card-ocr) · [사용법](https://apick.app/dev_guide/payment_card_ocr?utm_source=github&utm_medium=awesome&utm_campaign=korean-card-ocr) |
+| [`korean-image-moderation`](https://www.npmjs.com/package/korean-image-moderation) | 이미지의 선정적 콘텐츠 여부를 탐지하고 두 이미지의 유사도를 비교하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-image-moderation) · [사용법](https://apick.app/dev_guide/nsfw_detection?utm_source=github&utm_medium=awesome&utm_campaign=korean-image-moderation) |
+| [`korean-form-document`](https://www.npmjs.com/package/korean-form-document) | 각종 서식을 입력값으로 자동 작성하고 AI 로 빈칸을 채우는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-form-document) · [사용법](https://apick.app/dev_guide/form_document?utm_source=github&utm_medium=awesome&utm_campaign=korean-form-document) |
 
 ## 부동산·경매
 
@@ -78,6 +88,20 @@ const result = await lookupAccountHolder({ bank: '004', account_num: '1234567890
 | [`korean-exchange-rate`](https://www.npmjs.com/package/korean-exchange-rate) | 월평균·연평균·일별 환율을 조회하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-exchange-rate) · [사용법](https://apick.app/dev_guide/exchange_rate?utm_source=github&utm_medium=awesome&utm_campaign=korean-exchange-rate) |
 | [`korean-interest-rate`](https://www.npmjs.com/package/korean-interest-rate) | 대출금리와 국제 금리를 조회하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-interest-rate) · [사용법](https://apick.app/dev_guide/loan_interest_rate?utm_source=github&utm_medium=awesome&utm_campaign=korean-interest-rate) |
 | [`korean-crypto-market`](https://www.npmjs.com/package/korean-crypto-market) | 암호화폐 통합 시세와 김치프리미엄을 조회하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-crypto-market) · [사용법](https://apick.app/dev_guide/crypto_market?utm_source=github&utm_medium=awesome&utm_campaign=korean-crypto-market) |
+| [`korean-housing-finance`](https://www.npmjs.com/package/korean-housing-finance) | 주택담보대출, 주택연금 보증잔액, 보증료 미환급금, 대출 진행 단계를 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-housing-finance) · [사용법](https://apick.app/dev_guide/data_housing_bundle?utm_source=github&utm_medium=awesome&utm_campaign=korean-housing-finance) |
+
+## 생활·행정 증명서
+
+| 패키지 | 설명 | 링크 |
+| --- | --- | --- |
+| [`korean-pension-cert`](https://www.npmjs.com/package/korean-pension-cert) | 연금 가입증명·납부확인서·미납증명을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-pension-cert) · [사용법](https://apick.app/dev_guide/data_nps_bundle?utm_source=github&utm_medium=awesome&utm_campaign=korean-pension-cert) |
+| [`korean-pension-history`](https://www.npmjs.com/package/korean-pension-history) | 연금 가입내역·경력·일시금·수급 내역과 개인회생용 확인서를 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-pension-history) · [사용법](https://apick.app/dev_guide/data_nps_join_history?utm_source=github&utm_medium=awesome&utm_campaign=korean-pension-history) |
+| [`korean-insurance-premium-cert`](https://www.npmjs.com/package/korean-insurance-premium-cert) | 건강·연금보험료 납부 현황, 사업장 사회보험료, 건강검진 결과를 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-insurance-premium-cert) · [사용법](https://apick.app/dev_guide/data_nhis_payment_certificate?utm_source=github&utm_medium=awesome&utm_campaign=korean-insurance-premium-cert) |
+| [`korean-personal-tax-records`](https://www.npmjs.com/package/korean-personal-tax-records) | 근로소득지급명세서, 금융소득, 신고내역과 신고서 PDF, 소득 통합 조회를 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-personal-tax-records) · [사용법](https://apick.app/dev_guide/data_tax_bundle?utm_source=github&utm_medium=awesome&utm_campaign=korean-personal-tax-records) |
+| [`korean-family-cert`](https://www.npmjs.com/package/korean-family-cert) | 기본증명서, 가족관계증명서, 혼인관계증명서를 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-family-cert) · [사용법](https://apick.app/dev_guide/data_family_cert_family?utm_source=github&utm_medium=awesome&utm_campaign=korean-family-cert) |
+| [`korean-resident-registration`](https://www.npmjs.com/package/korean-resident-registration) | 주민등록표 등본·초본을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-resident-registration) · [사용법](https://apick.app/dev_guide/data_resident_registration?utm_source=github&utm_medium=awesome&utm_campaign=korean-resident-registration) |
+| [`korean-life-records`](https://www.npmjs.com/package/korean-life-records) | 병적증명, 여권 발급 이력·상태, 출입국 사실증명, 지방세·전기요금 납부 내역을 본인 승인으로 받아오는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-life-records) · [사용법](https://apick.app/dev_guide/data_military_service_cert?utm_source=github&utm_medium=awesome&utm_campaign=korean-life-records) |
+
 
 ## 업무 유틸리티
 
@@ -105,6 +129,9 @@ const result = await lookupAccountHolder({ bank: '004', account_num: '1234567890
 | [`korean-instagram-profile`](https://www.npmjs.com/package/korean-instagram-profile) | 인스타그램 공개 프로필과 게시물·릴스 정보를 조회하는 Node.js 라이브러리(비공식) | [GitHub](https://github.com/lead788/korean-instagram-profile) · [사용법](https://apick.app/dev_guide/instagram_profile?utm_source=github&utm_medium=awesome&utm_campaign=korean-instagram-profile) |
 | [`korean-x-profile`](https://www.npmjs.com/package/korean-x-profile) | X(구 트위터) 공개 프로필과 게시물 정보를 조회하는 Node.js 라이브러리(비공식) | [GitHub](https://github.com/lead788/korean-x-profile) · [사용법](https://apick.app/dev_guide/x_profile?utm_source=github&utm_medium=awesome&utm_campaign=korean-x-profile) |
 | [`korean-amazon-product`](https://www.npmjs.com/package/korean-amazon-product) | 아마존 상품의 제목·가격·평점 등 정보를 조회하는 Node.js 라이브러리(비공식) | [GitHub](https://github.com/lead788/korean-amazon-product) · [사용법](https://apick.app/dev_guide/amazon_product?utm_source=github&utm_medium=awesome&utm_campaign=korean-amazon-product) |
+| [`korean-google-media-search`](https://www.npmjs.com/package/korean-google-media-search) | 키워드로 이미지·뉴스·쇼핑·지도 장소를 검색하고 검색 순위를 확인하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-google-media-search) · [사용법](https://apick.app/dev_guide/google_image_search?utm_source=github&utm_medium=awesome&utm_campaign=korean-google-media-search) |
+| [`korean-reverse-image-search`](https://www.npmjs.com/package/korean-reverse-image-search) | 이미지를 보내 같은 이미지·유사 이미지가 올라온 곳을 찾는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-reverse-image-search) · [사용법](https://apick.app/dev_guide/google_lens_search?utm_source=github&utm_medium=awesome&utm_campaign=korean-reverse-image-search) |
+| [`korean-app-reviews`](https://www.npmjs.com/package/korean-app-reviews) | 앱의 사용자 리뷰와 평점을 조회하는 Node.js 라이브러리 | [GitHub](https://github.com/lead788/korean-app-reviews) · [사용법](https://apick.app/dev_guide/app_reviews?utm_source=github&utm_medium=awesome&utm_campaign=korean-app-reviews) |
 
 ## 한 번에 쓰고 싶다면
 
