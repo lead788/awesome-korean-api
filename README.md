@@ -1,5 +1,11 @@
 # awesome-korean-api
 
+[![에이픽 API 기능별 라이브러리 모음](https://raw.githubusercontent.com/lead788/awesome-korean-api/main/assets/hero.png)](https://apick.app/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-korean-api)
+
+[![가입부터 첫 호출까지 4단계](https://raw.githubusercontent.com/lead788/awesome-korean-api/main/assets/flow.png)](https://apick.app/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-korean-api)
+
+[![무료 포인트와 무료 체험 안내](https://raw.githubusercontent.com/lead788/awesome-korean-api/main/assets/free-start.png)](https://apick.app/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-korean-api)
+
 한국 서비스에 자주 쓰는 확인·조회 기능을 기능 하나당 패키지 하나로 나눈 Node.js 라이브러리 모음입니다.
 **에이픽(APICK) 인증키 하나로 이 목록의 모든 기능은 물론 계좌·신분증·사업자·등기·차량·부동산·택배·OCR·AI 생성까지 에이픽의 모든 API를 쓸 수 있습니다.** 승인·심사·계약 없이 회원가입만으로 시작하고, 쓴 만큼만 결제하며, 가격은 모두 공개입니다.
 
@@ -278,6 +284,12 @@ const result = await lookupAccountHolder({ bank: '004', account_num: '1234567890
 | 커머스 | [`korean-app-reviews`](https://www.npmjs.com/package/korean-app-reviews) — 앱 리뷰 조회<br>[`korean-amazon-product`](https://www.npmjs.com/package/korean-amazon-product) — 아마존 상품 정보 조회<br>[`korean-web-extract`](https://www.npmjs.com/package/korean-web-extract) — 가격 변동 감지 | 쿠팡 상품 조회 · 네이버 브랜드스토어 상품 조회 |
 | SNS 조회 | [`korean-youtube-data`](https://www.npmjs.com/package/korean-youtube-data) — 유튜브 검색, 유튜브 재생목록 조회, 유튜브 채널 조회, 유튜브 해시태그 영상 조회, 유튜브 댓글 조회, 유튜브 영상 정보 조회, 유튜브 썸네일 다운로드, 유튜브 자막 목록 조회, 유튜브 자막 다운로드<br>[`korean-instagram-profile`](https://www.npmjs.com/package/korean-instagram-profile) — 인스타그램 프로필 조회, 인스타그램 게시물·릴스 조회<br>[`korean-x-profile`](https://www.npmjs.com/package/korean-x-profile) — X 프로필 조회, X 게시물 조회<br>[`korean-linkedin-company`](https://www.npmjs.com/package/korean-linkedin-company) — 링크드인 회사 조회, 링크드인 채용공고 조회 | 유튜브 계정 정보 조회 · 틱톡 프로필 조회 · 링크드인 프로필 조회 · Bluesky 프로필 조회 · Bluesky 게시물 조회 · Mastodon 프로필 조회 · Mastodon 게시물 조회 · Hacker News 인기글 조회 · GitHub 저장소 조회 · Steam 게임 정보 조회 · App Store 리뷰 조회 · 원티드 채용공고 검색 · Telegram 채널 조회 · Google Play 앱 정보 조회 · 네이버 블로그 글 목록 조회 · 네이버 지식iN 검색 · Twitch 라이브 방송 조회 |
 | 구글 검색 | [`korean-google-search`](https://www.npmjs.com/package/korean-google-search) — 구글 키워드 검색<br>[`korean-google-media-search`](https://www.npmjs.com/package/korean-google-media-search) — 구글 이미지 검색(키워드로 검색), 구글 뉴스 검색, 구글 쇼핑 검색, 구글 지도 장소 검색, 구글 검색 순위 확인<br>[`korean-reverse-image-search`](https://www.npmjs.com/package/korean-reverse-image-search) — 구글 렌즈 검색(이미지로 검색) | - |
+
+[![에이픽이 제공하는 API 분야](https://raw.githubusercontent.com/lead788/awesome-korean-api/main/assets/all-apis.png)](https://apick.app/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-korean-api)
+
+## 지금 무료로 시작하기 / Start free now
+
+[에이픽 회원가입](https://apick.app/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-korean-api) 한 번이면 무료 포인트로 모든 패키지를 바로 써 볼 수 있고, 더 쓰고 싶을 때만 충전하면 됩니다. 월 고정비 없이 쓴 만큼만 차감됩니다. / Sign up once, try every package with free points, and top up only when you need more.
 
 ## 한 번에 쓰고 싶다면
 
